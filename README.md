@@ -122,7 +122,7 @@ javascript:(function(d){'use strict';var elts=(d.body||d.getElementsByTagName('b
 javascript:(function(d){'use strict';var s=d.createElement('style'),e=d.getElementById('debugCss');s.id='debugCss';s.innerHTML='*{background-color: rgba(0, 0, 0, .05) !important;outline: 1px solid #fff !important;}';if(null==e)(d.head||d.getElementsByTagName('head')[0]).appendChild(s);else e.parentNode.removeChild(e);})(document);
 ```
 
-### [Element-Stacking]](https://css-tricks.com/web-development-bookmarklets/)
+### [Element-Stacking](https://css-tricks.com/web-development-bookmarklets/)
 
 Displays each element with a black 10% opaque background, to better visualize nested elements, similar to Debug CSS but not reversible without refreshing the page.
 
